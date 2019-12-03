@@ -1,3 +1,4 @@
+### Plots
 ```
 using PackageCompiler
 packages = (:Plots, )
